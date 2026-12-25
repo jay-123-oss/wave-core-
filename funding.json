@@ -6,7 +6,7 @@
     "role": "owner",
     "name": "Jaydeep Prajapati",
     "email": "jaydeepprajapati30941@gmail.com",
-    "phone": "+91 9183120017",
+    "phone": "91-9183120017",
     "description": "Independent developer building Wave-Stack (Wave-Core): a #![no_std], zero-heap Rust deterministic autonomy and collision-reflex engine for micro-UAVs and edge robotics. 48-beam spherical encoder + HDC/VSA bitwise reflex core; verified on QNX 8.0 (QEMU/KVM) at ~0.807 us per reflex cycle, 0 bytes dynamic heap, 1000 Hz closed loop with zero missed frames.",
     "webpageUrl": {
       "url": "https://wave-core-chi.vercel.app"
