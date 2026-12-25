@@ -1,0 +1,66 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Jaydeep Prajapati",
+    "email": "jaydeepprajapati30941@gmail.com",
+    "phone": "+91 9183120017",
+    "description": "Independent developer building Wave-Stack (Wave-Core): a #![no_std], zero-heap Rust deterministic autonomy and collision-reflex engine for micro-UAVs and edge robotics. 48-beam spherical encoder + HDC/VSA bitwise reflex core; verified on QNX 8.0 (QEMU/KVM) at ~0.807 us per reflex cycle, 0 bytes dynamic heap, 1000 Hz closed loop with zero missed frames.",
+    "webpageUrl": {
+      "url": "https://wave-core-chi.vercel.app"
+    }
+  },
+  "projects": [
+    {
+      "guid": "wave-core",
+      "name": "Wave-Core (Wave-Stack)",
+      "description": "Deterministic hyperdimensional flight autonomy and real-time reflex engine for micro-UAVs in pure Rust. Zero-matrix-multiplication reflex core with C-ABI (wave-core.h + libwave_core.a) for PX4/ArduPilot/STM32/ESP32. Grant covers: physical micro-UAV test rig, HIL + MAVLink v2, outdoor flight validation, ARM Cortex-M4F/ESP32-S3 builds, reproducible open benchmark suite.",
+      "webpageUrl": {
+        "url": "https://wave-core-chi.vercel.app"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/jay-123-oss/wave-core-"
+      },
+      "licenses": [
+        "spdx:MIT",
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "rust",
+        "embedded",
+        "robotics",
+        "uav",
+        "drones",
+        "no-std",
+        "open-hardware",
+        "hd-computing",
+        "flight-control"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-india",
+        "type": "bank",
+        "description": "Bank transfer (Indian account). Details shared on request."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "wave-core-grant-2026",
+        "status": "active",
+        "name": "Wave-Core: physical micro-UAV validation + open benchmark suite",
+        "description": "Milestones: (1) physical micro-UAV test rig + HIL, (2) MAVLink v2 integration, (3) outdoor flight validation, (4) ARM/ESP32-S3 builds, (5) reproducible open benchmark suite + write-ups. Community engagement: quarterly forum update / talk.",
+        "amount": 300000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank-india"
+        ]
+      }
+    ]
+  }
+}
